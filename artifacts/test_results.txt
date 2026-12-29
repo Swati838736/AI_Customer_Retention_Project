@@ -1,0 +1,24 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Work\AI_Customer_Retention_Project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Work\AI_Customer_Retention_Project
+plugins: anyio-4.15.1
+collecting ... collected 15 items
+
+tests/test_app.py::test_app_starts_without_exception PASSED              [  6%]
+tests/test_app.py::test_navigation_contains_all_pages PASSED             [ 13%]
+tests/test_app.py::test_every_page_renders_without_exception PASSED      [ 20%]
+tests/test_app.py::test_prediction_form_returns_a_probability PASSED     [ 26%]
+tests/test_model.py::test_target_is_binary_and_clean PASSED              [ 33%]
+tests/test_model.py::test_feature_columns_exclude_identifiers PASSED     [ 40%]
+tests/test_model.py::test_split_is_stratified PASSED                     [ 46%]
+tests/test_model.py::test_metrics_are_in_valid_ranges PASSED             [ 53%]
+tests/test_model.py::test_lower_threshold_increases_recall PASSED        [ 60%]
+tests/test_model.py::test_prediction_returns_valid_probability PASSED    [ 66%]
+tests/test_model.py::test_unknown_category_is_handled PASSED             [ 73%]
+tests/test_model.py::test_feature_importance_sums_to_one PASSED          [ 80%]
+tests/test_model.py::test_model_bundle_roundtrip PASSED                  [ 86%]
+tests/test_model.py::test_review_flags_detect_risk_and_clear_safe_profiles PASSED [ 93%]
+tests/test_model.py::test_prepare_data_drops_invalid_targets_and_blanks PASSED [100%]
+
+============================= 15 passed in 44.61s =============================

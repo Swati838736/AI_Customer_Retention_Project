@@ -1,0 +1,16 @@
+AI-Powered Customer Intelligence and Retention Platform
+Model evidence summary
+=======================================================
+Dataset rows: 2,200
+Churned: 643 (29.23%)
+Features used: 13
+Decision threshold: 40%
+Test rows: 440
+Actual churners in test set: 129
+Accuracy: 0.5023
+Precision: 0.3321
+Recall: 0.6899
+F1-score: 0.4484
+ROC-AUC: 0.5788
+Majority-class baseline accuracy: 0.7068
+Confusion matrix [[TN, FP], [FN, TP]]: [[132, 179], [40, 89]]
